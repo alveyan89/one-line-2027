@@ -1,6 +1,6 @@
 # One Line: 2027
 
-> Bitcoin ends 2027 above $150,000, and the quantum panic of 2026 earns a wing in the Y2K museum.
+> Bitcoin ends 2027 above $200,000, and quantum computing's first real casualty is the shorts.
 
 ## Run
 
