@@ -1,6 +1,6 @@
 # One Line: 2027
 
-> Bitcoin ends 2027 above $200,000, and quantum computing's first real casualty is the shorts.
+> In 2027, an AI will be charged with insider trading, and its defense will be that it read everything.
 
 ## Run
 

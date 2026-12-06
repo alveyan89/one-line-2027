@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const SENTENCE =
-  "Bitcoin ends 2027 above $200,000, and quantum computing's first real casualty is the shorts.";
+  "In 2027, an AI will be charged with insider trading, and its defense will be that it read everything.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", `${SENTENCE}\n`, "utf8");
